@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "YouTube Shorts Auto-Scroll",
-  "version": "1.0.2",
-  "description": "Scrolls to the next YouTube Short when the current video finishes.",
+  "version": "1.0.3",
+  "description": "Auto-scroll to the next YouTube Short when the current video ends. Watch hands-free and pause, seek, or scroll whenever you like.",
   "content_scripts": [
     {
       "matches": [
@@ -19,5 +19,7 @@
     "32": "icon-32.png",
     "48": "icon-48.png",
     "128": "icon-128.png"
-  }
+  },
+  "author": "MoshPe",
+  "homepage_url": "https://github.com/MoshPe/YoutubeScrollerPlugin"
 }
